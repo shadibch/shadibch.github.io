@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shadi Albarhouch – Senior Solution &amp; Product Architect</title>
+<meta name="description" content="Senior Solution and Product Architect with 24 years in Java, big data, cloud security and AI. Based in Doha, Qatar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8f3;--sf:#fff;--tx:#14213d;--mu:#5b6478;--ac:#9a6b12;--bd:#e6e1d4;--hero:#14213d;--ht:#f6f1e4;--hm:#b8c0d6;--hac:#e3b55c;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1220;--sf:#151c30;--tx:#eef0f6;--mu:#a3abc0;--ac:#e3b55c;--bd:#263050;--hero:#0a0f1c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1220;--sf:#151c30;--tx:#eef0f6;--mu:#a3abc0;--ac:#e3b55c;--bd:#263050;--hero:#0a0f1c;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
+a{color:inherit}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--bd)}
+nav .w{display:flex;align-items:center;gap:22px;height:56px}
+.logo{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:20px;text-decoration:none;margin-right:auto}
+.logo span{color:var(--ac)}
+nav a.l{font-size:14px;font-weight:500;color:var(--mu);text-decoration:none}
+nav a.l:hover{color:var(--ac)}
+#t{border:1px solid var(--bd);background:var(--sf);color:var(--tx);border-radius:999px;width:34px;height:34px;cursor:pointer;font-size:15px}
+@media(max-width:720px){nav a.l{display:none}}
+.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(227,181,92,.22),transparent 60%),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px) 0 0/44px 44px,var(--hero);color:var(--ht);padding:84px 0 72px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--hac);border:1px solid rgba(227,181,92,.4);padding:5px 12px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(40px,7vw,72px);font-weight:700}
+.hero h2{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:clamp(17px,2.4vw,22px);color:var(--hm);margin:14px 0 22px}
+.hero p{max-width:640px;color:var(--hm);font-size:17px;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.b{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid rgba(246,241,228,.35);color:var(--ht)}
+.b.p{background:var(--hac);color:#14213d;border-color:var(--hac)}
+.b:hover{transform:translateY(-1px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-34px;position:relative}
+.st{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:20px 18px;box-shadow:0 10px 30px rgba(10,15,28,.12)}
+.st b{display:block;font:700 34px/1 Fraunces,Georgia,serif;color:var(--ac)}
+.st span{font-size:13px;color:var(--mu);display:block;margin-top:8px;line-height:1.4}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+section{padding:68px 0 0}
+.k{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);margin-bottom:10px}
+section h2{font-size:clamp(28px,4vw,38px);margin-bottom:26px}
+.ab{display:grid;grid-template-columns:1.6fr 1fr;gap:34px}
+.ab p{margin:0 0 14px;color:var(--mu)}
+.ab p:first-child{color:var(--tx);font-size:18px}
+.facts{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:22px;font-size:14px}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--bd)}
+.facts div:last-child{border:0}
+.facts span{color:var(--mu)}
+.facts b{font-weight:600;text-align:right}
+@media(max-width:720px){.ab{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:22px}
+.card h3{font-size:18px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips i{font-style:normal;font-size:13px;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--bd)}
+.tl{border-left:2px solid var(--bd);margin-left:6px}
+.job{position:relative;padding:0 0 34px 28px}
+.job::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 4px var(--bg)}
+.job h3{font-size:20px}
+.job .m{font-size:14px;color:var(--mu);margin:4px 0 10px}
+.job .m b{color:var(--ac);font-weight:600}
+.job ul{margin:0;padding-left:18px;color:var(--mu)}
+.job li{margin-bottom:6px}
+.pc{display:flex;flex-direction:column}
+.pc p{color:var(--mu);font-size:15px;margin:0 0 14px}
+.pc .chips{margin-top:auto;padding-bottom:14px}
+.pc a{font-size:14px;font-weight:600;color:var(--ac);text-decoration:none}
+.pc a:hover{text-decoration:underline}
+.contact{background:var(--hero);color:var(--ht);border-radius:20px;padding:44px 34px;margin-top:0}
+.contact h2{margin-bottom:10px}
+.contact p{color:var(--hm);max-width:560px;margin:0 0 26px}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.cl a{display:block;text-decoration:none;border:1px solid rgba(246,241,228,.22);border-radius:12px;padding:14px 16px;font-size:15px;word-break:break-word}
+.cl a:hover{border-color:var(--hac)}
+.cl small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--hac);margin-bottom:3px}
+footer{padding:40px 0 44px;color:var(--mu);font-size:13px;text-align:center}
+@media print{nav,#t{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+<a class="logo" href="#top">Shadi<span>.</span></a>
+<a class="l" href="#about">About</a><a class="l" href="#skills">Skills</a><a class="l" href="#experience">Experience</a><a class="l" href="#projects">Projects</a><a class="l" href="#contact">Contact</a>
+<button id="t" aria-label="Toggle light or dark theme">◐</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="w">
+<span class="eyebrow">Doha, Qatar · Open to relocation</span>
+<h1>Shadi Albarhouch</h1>
+<h2>Senior Solution &amp; Product Architect · Java, Data &amp; AI</h2>
+<p>I design secure, scalable systems for fintech, telecom, government and healthcare, and build SaaS products end to end, from architecture to go-to-market. Twenty-four years of shipping, now focused on the Gulf region.</p>
+<div class="btns"><a class="b p" href="mailto:shadi.barhouch@gmail.com">Email me</a><a class="b" href="https://www.linkedin.com/in/shadi-albarhouch-a16a506" target="_blank" rel="noopener">LinkedIn</a><a class="b" href="https://github.com/shadibch" target="_blank" rel="noopener">GitHub</a></div>
+</div></header>
+
+<div class="w"><div class="stats">
+<div class="st"><b>24</b><span>years in software engineering</span></div>
+<div class="st"><b>2M</b><span>customers on the money-exchange platform I architect</span></div>
+<div class="st"><b>4</b><span>real-time telecom platforms delivered to production at Proximus</span></div>
+<div class="st"><b>9</b><span>developers led, with security and quality gates in CI/CD</span></div>
+</div></div>
+
+<main class="w">
+<section id="about"><div class="k">About</div><h2>Architecture that survives production</h2>
+<div class="ab"><div>
+<p>I’m a solution and product architect who sets architecture standards, runs design reviews and leads teams on Java and Spring Boot platforms, with microservices, Kafka and OAuth2/JWT with Keycloak at the core.</p>
+<p>My background spans enterprise Java, real-time big data (Spark, Flink, Kafka, Databricks) and secure cloud design on Azure and OpenShift: VNet isolation, private endpoints, mTLS and infrastructure as code. I also bring machine learning and AI into enterprise architectures, and use Claude daily for code solutions, code review and security checks.</p>
+<p>Alongside client work, I build my own SaaS products for Arabic-speaking markets, so I know the full journey from requirements to deployment to customers.</p>
+</div>
+<div class="facts">
+<div><span>Based in</span><b>Doha, Qatar</b></div>
+<div><span>Languages</span><b>Arabic (native), English (fluent)</b></div>
+<div><span>Also</span><b>French (B), Dutch (basic)</b></div>
+<div><span>Education</span><b>B.Eng. Electronic Engineering, Damascus University</b></div>
+<div><span>Certified</span><b>Java JSCE 1.4, Scrum Fundamentals</b></div>
+</div></div></section>
+
+<section id="skills"><div class="k">Skills</div><h2>The toolkit</h2>
+<div class="grid">
+<div class="card"><h3>Architecture</h3><div class="chips"><i>Solution &amp; product architecture</i><i>Microservices</i><i>Event-driven</i><i>DDD</i><i>SOA</i><i>REST &amp; GraphQL</i><i>ADRs</i><i>Architecture reviews</i></div></div>
+<div class="card"><h3>Backend</h3><div class="chips"><i>Java 8–21</i><i>Spring Boot</i><i>Spring Security</i><i>Spring Cloud</i><i>JPA / Hibernate</i><i>Python</i><i>Django REST</i></div></div>
+<div class="card"><h3>Data &amp; Streaming</h3><div class="chips"><i>Apache Kafka</i><i>Apache Flink</i><i>Spark / PySpark</i><i>Azure Databricks</i><i>Hive</i><i>Azure Data Factory</i></div></div>
+<div class="card"><h3>Cloud &amp; DevOps</h3><div class="chips"><i>Azure</i><i>Kubernetes</i><i>Docker</i><i>OpenShift</i><i>Bicep (IaC)</i><i>GitLab CI/CD</i><i>Jenkins</i><i>SonarQube</i><i>Prometheus</i><i>Grafana</i></div></div>
+<div class="card"><h3>Security &amp; Compliance</h3><div class="chips"><i>Keycloak</i><i>OAuth2</i><i>JWT</i><i>mTLS</i><i>KYC / AML</i><i>HIPAA-aligned design</i><i>Private endpoints &amp; DNS</i></div></div>
+<div class="card"><h3>Data Stores</h3><div class="chips"><i>PostgreSQL</i><i>Oracle</i><i>MongoDB</i><i>Redis</i><i>Cassandra</i><i>Elasticsearch</i><i>Solr</i></div></div>
+<div class="card"><h3>Frontend</h3><div class="chips"><i>React 19</i><i>Vite</i><i>MUI</i><i>i18n with RTL</i><i>Angular</i></div></div>
+<div class="card"><h3>AI &amp; Quality</h3><div class="chips"><i>ML on streaming data</i><i>Deep learning</i><i>AI architecture review</i><i>JUnit</i><i>Mockito</i><i>Playwright</i><i>pytest</i></div></div>
+</div></section>
+
+<section id="experience"><div class="k">Experience</div><h2>Where I’ve built</h2>
+<div class="tl">
+<div class="job"><h3>Java Architect</h3><div class="m"><b>thegroup.com.qa</b> · Doha, Qatar · Dec 2025 – Present</div><ul>
+<li>Architect the Spring Boot backend of a money-exchange platform serving 2 million customers and onboarding about 2,000 new subscribers a month.</li>
+<li>Model registration, transactions, KYC and AML with DDD on JPA, PostgreSQL and Oracle; secure the APIs with Keycloak (JWT) and Spring Security.</li>
+<li>Lead 9 developers: secure-coding standards, code reviews, and delivery through Docker, Kubernetes and GitLab CI/CD with SonarQube gates.</li></ul></div>
+<div class="job"><h3>Freelance Java Architect</h3><div class="m"><b>European Parliament</b> · Dec 2024 – Nov 2025</div><ul>
+<li>Designed a CMS-integrated content feed on Java 17 and Spring Boot, exposing REST and GraphQL APIs for visitor information.</li>
+<li>Deployed on OpenShift under DevSecOps practices, with Jenkins and SonarQube test reporting.</li></ul></div>
+<div class="job"><h3>Senior Data Engineer (Architect Level)</h3><div class="m"><b>Proximus</b> · Brussels, Belgium · Apr 2019 – Sep 2024</div><ul>
+<li>Delivered 4 production real-time platforms for Belgium’s largest telecom on Kafka, Flink, PySpark, Redis and Hive.</li>
+<li>Built RTCM, which computes crowd density per cell in real time and approximates caller location for the 112 emergency service; secured with mTLS.</li>
+<li>Built BeALert, an SMS alerting service for targeted areas, on Databricks; migrated RTLS and RTCM from OpenShift to Azure with zero downtime.</li></ul></div>
+<div class="job"><h3>Big Data Developer</h3><div class="m"><b>Thales</b> · Dubai, UAE · Feb 2018 – Mar 2019</div><ul>
+<li>Built traffic prediction on Java 8, Spark, Kafka and Elasticsearch, applying machine learning (K-NN, ensembles) to streaming data.</li></ul></div>
+<div class="job"><h3>Java Architect</h3><div class="m"><b>Telefonica / O2</b> · Munich, Germany · Oct 2017 – Feb 2018</div><ul>
+<li>Led the architecture of an ESB broker for a prepaid mobile system spanning multiple European providers.</li></ul></div>
+<div class="job"><h3>Earlier roles, 2002 – 2017</h3><div class="m"><b>MAnalyze · Ministry of Interior, Qatar · Keplers · Accumed · Softnet · Invest4all · Vermeg · BFI Group</b></div><ul>
+<li>Delivered Qatar’s national Residency Permit System (Java/J2EE) and led enterprise Java teams in healthcare, e-government and stock-market software.</li>
+<li>Improved a healthcare system’s performance by 80% and cut implementation time by 60% with a model-driven framework.</li></ul></div>
+</div></section>
+
+<section id="projects"><div class="k">Products &amp; projects</div><h2>What I build on my own</h2>
+<div class="grid">
+<div class="card pc"><h3>CAMS Clinic Platform</h3><p>Bilingual Arabic/English (RTL) SaaS for Gulf private clinics: registration, e-prescriptions, lab and imaging, billing and HAAD-standard reporting. I lead go-to-market for the UAE, Saudi Arabia and Qatar.</p><div class="chips"><i>SaaS</i><i>HAAD</i><i>RTL</i></div><a href="https://camsclinic.org" target="_blank" rel="noopener">camsclinic.org →</a></div>
+<div class="card pc"><h3>HIPAA-aligned Azure Deployment</h3><p>Private-network architecture on Azure Container Apps with VNet, private endpoints and DNS, defined in Bicep, plus a published Render-versus-Azure deployment guide.</p><div class="chips"><i>Azure</i><i>Bicep</i><i>HIPAA</i></div><a href="https://github.com/shadibch/infra" target="_blank" rel="noopener">github.com/shadibch/infra →</a></div>
+<div class="card pc"><h3>B2B Commerce Platform</h3><p>Multi-company ordering app with JWT roles, order lifecycle, PDF invoicing and an Arabic/English UI, on Django REST Framework and React 19.</p><div class="chips"><i>Django</i><i>React</i><i>PostgreSQL</i></div><a href="https://github.com/shadibch/b2brepository-" target="_blank" rel="noopener">View on GitHub →</a></div>
+<div class="card pc"><h3>AML REST API</h3><p>Sanctions-screening and risk-assessment API for compliance workflows, documented with use case and activity diagrams.</p><div class="chips"><i>REST</i><i>KYC / AML</i><i>Compliance</i></div></div>
+</div></section>
+
+<section id="contact"><div class="contact"><div class="k" style="color:var(--hac)">Contact</div><h2>Let’s talk</h2>
+<p>Open to senior architecture and product-engineering roles, with relocation possible. The fastest way to reach me is email.</p>
+<div class="cl">
+<a href="mailto:shadi.barhouch@gmail.com"><small>Email</small>shadi.barhouch@gmail.com</a>
+<a href="tel:+97459929134"><small>Mobile (Qatar)</small>+974 5992 9134</a>
+<a href="tel:+963949522575"><small>Mobile</small>+963 949 522 575</a>
+<a href="https://www.linkedin.com/in/shadi-albarhouch-a16a506" target="_blank" rel="noopener"><small>LinkedIn</small>shadi-albarhouch</a>
+<a href="https://github.com/shadibch" target="_blank" rel="noopener"><small>GitHub</small>github.com/shadibch</a>
+</div></div></section>
+</main>
+<footer>© 2026 Shadi Albarhouch · Doha, Qatar</footer>
+
+<script>
+(function(){
+var r=document.documentElement,b=document.getElementById('t');
+function cur(){return r.getAttribute('data-theme')||(window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}
+try{var s=localStorage.getItem('th');if(s)r.setAttribute('data-theme',s)}catch(e){}
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('th',n)}catch(e){}});
+})();
+</script>
+</body>
+</html>
